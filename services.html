@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Services - Chennai Blood Centre</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<style>
+
+/* PAGE SPECIFIC */
+
+.full-image{
+width:100%;
+height:auto;
+display:block;
+}
+
+/* TABS */
+
+.tabs{
+width:85%;
+margin:40px auto;
+}
+
+.tab-buttons{
+display:flex;
+flex-wrap:wrap;
+}
+
+.tab-buttons button{
+flex:1;
+padding:14px;
+border:none;
+background:#d32f2f;
+color:white;
+font-weight:bold;
+cursor:pointer;
+}
+
+.tab-buttons button.active{
+background:#777;
+}
+
+.tab-content{
+display:none;
+background:#e6a3a3;
+padding:35px 50px;
+line-height:1.7;
+}
+
+.tab-content.active{
+display:block;
+}
+
+/* BOTTOM IMAGE */
+
+.center-image{
+display:block;
+width:70%;
+margin:40px auto;
+border-radius:10px;
+}
+
+</style>
+
+<script>
+function openTab(tabName,btn){
+
+let tabs=document.querySelectorAll(".tab-content");
+let buttons=document.querySelectorAll(".tab-buttons button");
+
+tabs.forEach(t=>t.classList.remove("active"));
+buttons.forEach(b=>b.classList.remove("active"));
+
+document.getElementById(tabName).classList.add("active");
+btn.classList.add("active");
+
+}
+</script>
+
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+<div class="icons">
+<a href="#"><i class="fa fa-facebook"></i></a>
+<a href="#"><i class="fa fa-twitter"></i></a>
+<a href="#"><i class="fa fa-instagram"></i></a>
+<a href="#"><i class="fa fa-youtube"></i></a>
+</div>
+
+<div class="availability">
+AVAILABLE 24 HOURS FOR BLOOD SUPPORT
+</div>
+</div>
+
+<!-- HEADER -->
+<header class="main-header">
+<img src="logo.png" class="logo">
+
+<div class="header-text">
+<h1>CHENNAI BLOOD CENTRE</h1>
+<p>Run by Mercy Educational & Charitable Trust</p>
+</div>
+</header>
+
+<!-- NAVBAR -->
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="mercytrust.html">Mercy Educational Trust</a>
+<a href="bloodfacts.html">Blood Facts</a>
+<a href="camps.html">Blood Donation Camps</a>
+<a href="bloodoncall.html">Blood On Call</a>
+<a href="donors.html">Blood Donors</a>
+<a href="services.html">Services</a>
+<a href="gallery.html">Gallery</a>
+<a href="videos.html">Videos</a>
+<a href="faq.html">FAQ</a>
+<a href="contact.html">Contact Us</a>
+</nav>
+
+<!-- IMAGE HEADER -->
+<img src="img5.png" class="full-image">
+
+<!-- TABS -->
+<div class="tabs">
+
+<div class="tab-buttons">
+<button class="active" onclick="openTab('tab1',this)">
+VOLUNTARY BLOOD DONORS
+</button>
+
+<button onclick="openTab('tab2',this)">
+FREE BLOOD COMPONENTS
+</button>
+
+<button onclick="openTab('tab3',this)">
+OTHER ACTIVITIES
+</button>
+</div>
+
+<!-- TAB 1 -->
+<div id="tab1" class="tab-content active">
+
+<p>
+CBC relies totally on voluntary donors and dispenses blood to those in need
+without asking for replacement donation. Voluntary blood donation is a
+selfless service and an expression of love for mankind.
+CBC does not ask for replacement donors for providing blood to those in need.
+</p>
+
+<p>
+One can donate blood at CBC Blood Centre any day & at any time between
+9 am to 8 pm. CBC offers a perfect blend of art and technology with its
+state-of-the-art architecture to every visiting blood donor where one can
+donate blood in a serene environment and makes your day while you donate
+3 lives in form of a pint of blood.
+</p>
+
+</div>
+
+<!-- TAB 2 -->
+<div id="tab2" class="tab-content">
+
+<p>
+CBC provides safe blood components including packed cells, plasma and platelets.
+All units are tested for infectious diseases and processed using modern technology
+to ensure safety and quality.
+</p>
+
+<p>
+Component therapy ensures optimal usage of donated blood and helps save
+multiple lives from a single donation.
+</p>
+
+</div>
+
+<!-- TAB 3 -->
+<div id="tab3" class="tab-content">
+
+<p>
+CBC regularly conducts blood donation camps, awareness programs,
+and health education initiatives.
+</p>
+
+<p>
+These activities help encourage voluntary blood donation and maintain
+adequate blood supply for emergencies.
+</p>
+
+</div>
+
+</div>
+
+<!-- BOTTOM IMAGE -->
+<img src="img8.png" class="center-image">
+
+<!-- FOOTER -->
+<footer>
+
+<div class="footer-logo-container">
+<img src="logo.png" class="footer-logo">
+</div>
+
+<div class="footer-grid">
+
+<div>
+<h3>Anna Nagar</h3>
+<p><i class="fa fa-map-marker"></i> No.70 Sindhoor Complex</p>
+<p><i class="fa fa-phone"></i> 044-48504455</p>
+</div>
+
+<div>
+<h3>Ambattur</h3>
+<p><i class="fa fa-map-marker"></i> Plot No.2 Ambattur</p>
+<p><i class="fa fa-phone"></i> 044-42055222</p>
+</div>
+
+<div>
+<h3>Blood Enquiry</h3>
+<p><i class="fa fa-phone"></i> +91 8248572287</p>
+<p><i class="fa fa-phone"></i> +91 9962997094</p>
+</div>
+
+</div>
+
+<div class="footer-icons">
+<a href="#"><i class="fa fa-facebook"></i></a>
+<a href="#"><i class="fa fa-twitter"></i></a>
+<a href="#"><i class="fa fa-instagram"></i></a>
+<a href="#"><i class="fa fa-youtube"></i></a>
+</div>
+
+<p class="copyright">
+© Chennai Blood Centre
+</p>
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,324 @@
+<!DOCTYPE html> 
+<html>
+<head>
+<title>Chennai Blood Centre</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<script src="script.js" defer></script>
+
+<style>
+
+/* TOPBAR */
+.topbar{
+background:#f5f5f5;
+height:45px;
+position:relative;
+}
+
+/* LEFT ICONS */
+.icons{
+position:absolute;
+left:20px;
+top:5px;
+display:flex;
+align-items:center;
+}
+
+.icons a{
+color:black;
+margin-right:12px;
+font-size:18px;
+text-decoration:none;
+}
+
+.icons a:hover{
+color:red;
+}
+
+/* RIGHT LOGIN */
+.login-container{
+position:absolute;
+right:20px;
+top:5px;
+}
+
+/* LOGIN BUTTON */
+.login-btn{
+display:flex;
+flex-direction:column;
+align-items:center;
+text-decoration:none;
+}
+
+/* LOGIN ICON */
+.login-btn i{
+background:linear-gradient(45deg, maroon, red);
+color:white;
+padding:8px 10px;
+border-radius:50%;
+font-size:18px;
+box-shadow:0 0 8px rgba(255,0,0,0.6);
+transition:0.3s;
+}
+
+/* LOGIN TEXT */
+.login-btn span{
+font-size:10px;
+color:maroon;
+margin-top:2px;
+font-weight:bold;
+}
+
+/* HOVER EFFECT */
+.login-btn:hover i{
+transform:scale(1.2);
+background:black;
+box-shadow:0 0 12px red;
+}
+
+.login-btn:hover span{
+color:black;
+}
+
+/* MOVING TEXT */
+.availability{
+position:absolute;
+left:300px;
+top:10px;
+white-space:nowrap;
+color:red;
+font-weight:bold;
+animation:moveText 12s linear infinite;
+}
+
+@keyframes moveText{
+from{left:300px;}
+to{left:100%;}
+}
+
+/* STUDENT INFO */
+.student-info{
+background:#ffecec;
+text-align:center;
+padding:12px;
+font-weight:bold;
+color:#800000;
+font-size:16px;
+}
+
+/* SLIDER */
+.slider img{
+width:100%;
+animation:fade 2s;
+border-radius:10px;
+}
+
+@keyframes fade{
+from{opacity:0.5;}
+to{opacity:1;}
+}
+
+/* IMAGE HOVER */
+.hover img{
+width:100%;
+transition:0.4s;
+border-radius:10px;
+}
+
+.hover img:hover{
+transform:scale(1.05);
+}
+
+/* BUTTON */
+button{
+transition:0.3s;
+border-radius:6px;
+}
+
+button:hover{
+background:maroon;
+color:white;
+transform:scale(1.05);
+}
+
+/* SECTION SPACING */
+section{
+margin-bottom:30px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+
+<!-- LEFT ICONS -->
+<div class="icons">
+<a href="#"><i class="fa fa-facebook"></i></a>
+<a href="#"><i class="fa fa-twitter"></i></a>
+<a href="#"><i class="fa fa-instagram"></i></a>
+<a href="#"><i class="fa fa-youtube"></i></a>
+</div>
+
+<!-- RIGHT LOGIN -->
+<div class="login-container">
+<a href="login.html" class="login-btn">
+<i class="fa fa-user"></i>
+<span>Sign In</span>
+</a>
+</div>
+
+<!-- MOVING TEXT -->
+<div class="availability">
+AVAILABLE 24 HOURS FOR BLOOD SUPPORT
+</div>
+
+</div>
+
+<!-- HEADER -->
+<header class="main-header">
+<img src="logo.png" class="logo">
+
+<div class="header-text">
+<h1>CHENNAI BLOOD CENTRE</h1>
+<p>Run by Mercy Educational & Charitable Trust</p>
+</div>
+</header>
+
+<!-- NAVBAR -->
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="mercytrust.html">Mercy Educational Trust</a>
+<a href="bloodfacts.html">Blood Facts</a>
+<a href="camps.html">Blood Donation Camps</a>
+<a href="bloodoncall.html">Blood On Call</a>
+<a href="donors.html">Blood Donors</a>
+<a href="services.html">Services</a>
+<a href="gallery.html">Gallery</a>
+<a href="videos.html">Videos</a>
+<a href="faq.html">FAQ</a>
+<a href="contact.html">Contact Us</a>
+</nav>
+
+<!-- STUDENT INFO -->
+<div class="student-info">
+Ayush Kumar | Reg No: 24BCE5272
+</div>
+
+<!-- SLIDER -->
+<section class="slider">
+<img id="slide" src="img1.png">
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+<h2>Blood Bank in Chennai, Plasma Bank | Chennai Blood Centre</h2>
+
+<p>
+CHENNAI BLOOD CENTRE (CBC) & Apheresis centre Situated at Anna Nagar
+(Run By Mercy Educational & Charitable Trust). One of the most modern
+blood banks in India with state-of-art technologies and services.
+</p>
+
+<p>
+Licensed by state and central government. All samples screened for HIV,
+HBsAg, HCV, Malaria and VDRL with stringent quality standards.
+</p>
+</section>
+
+<!-- IMAGE -->
+<section class="hover">
+<img src="donation.png">
+</section>
+
+<!-- BLOOD TABLE -->
+<section class="blood-table">
+<h2>Blood Availability</h2>
+
+<table>
+<tr>
+<th>Blood Group</th>
+<th>Whole Blood</th>
+<th>Platelets</th>
+<th>Plasma</th>
+</tr>
+
+<tr><td>A+</td><td>Available</td><td>Available</td><td>Available</td></tr>
+<tr><td>B+</td><td>Available</td><td>Low</td><td>Available</td></tr>
+<tr><td>O+</td><td>Available</td><td>Available</td><td>Available</td></tr>
+<tr><td>AB+</td><td>Low</td><td>Available</td><td>Available</td></tr>
+</table>
+
+</section>
+
+<!-- FORM -->
+<section class="camp">
+
+<form onsubmit="return validateForm()">
+
+<h2>BOOK A CAMP</h2>
+
+<input type="text" id="name" placeholder="Your Name">
+<input type="text" placeholder="Organization">
+<input type="email" placeholder="Email">
+<input type="text" placeholder="Mobile">
+<input type="date">
+
+<button>Send</button>
+
+</form>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+<div class="footer-logo-container">
+<img src="logo.png" class="footer-logo">
+</div>
+
+<div class="footer-grid">
+
+<div>
+<h3>Anna Nagar</h3>
+<p><i class="fa fa-map-marker"></i> No.70 Sindhoor Complex</p>
+<p><i class="fa fa-phone"></i> 044-48504455</p>
+</div>
+
+<div>
+<h3>Ambattur</h3>
+<p><i class="fa fa-map-marker"></i> Plot No.2 Ambattur</p>
+<p><i class="fa fa-phone"></i> 044-42055222</p>
+</div>
+
+<div>
+<h3>Blood Enquiry</h3>
+<p><i class="fa fa-phone"></i> +91 8248572287</p>
+<p><i class="fa fa-phone"></i> +91 9962997094</p>
+</div>
+
+</div>
+
+<div class="footer-icons">
+<a href="#"><i class="fa fa-facebook"></i></a>
+<a href="#"><i class="fa fa-twitter"></i></a>
+<a href="#"><i class="fa fa-instagram"></i></a>
+<a href="#"><i class="fa fa-youtube"></i></a>
+</div>
+
+<p class="copyright">
+© Chennai Blood Centre
+</p>
+
+</footer>
+
+</body>
+</html>

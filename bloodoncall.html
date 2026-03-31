@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Blood On Call - Chennai Blood Centre</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<style>
+
+/* PAGE SPECIFIC */
+
+.full-image{
+width:100%;
+height:auto;
+display:block;
+}
+
+/* TAB SECTION */
+
+.blood-tabs{
+width:90%;
+margin:40px auto;
+}
+
+.tab-buttons{
+display:flex;
+flex-wrap:wrap;
+}
+
+.tab-buttons button{
+flex:1;
+padding:14px;
+border:none;
+background:#b30000;
+color:white;
+font-weight:bold;
+cursor:pointer;
+}
+
+.tab-buttons button.active{
+background:#777;
+}
+
+.tab-content{
+background:#f4b6b6;
+padding:30px;
+line-height:1.7;
+display:none;
+}
+
+.tab-content.active{
+display:block;
+}
+
+</style>
+
+<script>
+function openTab(id,btn){
+let contents=document.querySelectorAll(".tab-content");
+let buttons=document.querySelectorAll(".tab-buttons button");
+
+contents.forEach(c=>c.classList.remove("active"));
+buttons.forEach(b=>b.classList.remove("active"));
+
+document.getElementById(id).classList.add("active");
+btn.classList.add("active");
+}
+</script>
+
+</head>
+
+<body>
+
+<!-- HEADER SAME AS ALL PAGES -->
+<div class="topbar">
+<div class="icons">
+<a href="#"><i class="fa fa-facebook"></i></a>
+<a href="#"><i class="fa fa-twitter"></i></a>
+<a href="#"><i class="fa fa-instagram"></i></a>
+<a href="#"><i class="fa fa-youtube"></i></a>
+</div>
+
+<div class="availability">
+AVAILABLE 24 HOURS FOR BLOOD SUPPORT
+</div>
+</div>
+
+<header class="main-header">
+<img src="logo.png" class="logo">
+
+<div class="header-text">
+<h1>CHENNAI BLOOD CENTRE</h1>
+<p>Run by Mercy Educational & Charitable Trust</p>
+</div>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="mercytrust.html">Mercy Educational Trust</a>
+<a href="bloodfacts.html">Blood Facts</a>
+<a href="camps.html">Blood Donation Camps</a>
+<a href="bloodoncall.html">Blood On Call</a>
+<a href="donors.html">Blood Donors</a>
+<a href="services.html">Services</a>
+<a href="gallery.html">Gallery</a>
+<a href="videos.html">Videos</a>
+<a href="faq.html">FAQ</a>
+<a href="contact.html">Contact Us</a>
+</nav>
+
+<!-- IMAGE -->
+<img src="img5.png" class="full-image">
+
+<!-- TABS -->
+<div class="blood-tabs">
+
+<div class="tab-buttons">
+<button class="active" onclick="openTab('t1',this)">
+TO GET BLOOD
+</button>
+
+<button onclick="openTab('t2',this)">
+SAMPLE PICK UP & DELIVERY
+</button>
+
+<button onclick="openTab('t3',this)">
+WHY BLOOD TESTING CHARGES?
+</button>
+</div>
+
+<!-- TAB 1 -->
+<div id="t1" class="tab-content active">
+
+<ul>
+<li>You must have doctor’s prescription</li>
+<li>properly labeled blood sample in plain tube & EDTA tube.</li>
+</ul>
+
+<h3>Cross Match</h3>
+
+<p>
+Depending upon blood component it may take 45 minutes.
+You have to pay service charge as per the Govt rate list.
+Rates may change without any updating on website.
+Blood can be sometimes in short supply and it is better
+to check with cross match lab before you visit with blood sample.
+</p>
+
+<p>
+In a country where blood is very scarce resource and there are not
+enough voluntary blood donors, CBC made it very simple to get blood.
+This is no wonder when you believe in voluntary non-remunerated blood
+donations. When you need blood, you call CBC and book the needed
+component. If it is available it is given to you without asking for
+replacement at predefined testing charges.
+</p>
+
+<p>
+If you are a blood donor of CBC or Drive Organiser, you can mention
+that while placing request. You should however send the person with
+Doctor’s prescription for specific component and blood sample of
+patient for cross match. Thus, blood banking simplified.
+</p>
+
+</div>
+
+<!-- TAB 2 -->
+<div id="t2" class="tab-content">
+
+<p>
+CBC offers the facility of sample pick up and delivery of components
+from distant hospitals. The patient need not come all the way to blood
+centre. A nominal charge is levied towards this service to accommodate
+the cost. With this the patient could get needed blood component
+without any hassle.
+</p>
+
+</div>
+
+<!-- TAB 3 -->
+<div id="t3" class="tab-content">
+
+<p>
+CBC administers only approved testing charges uniformly from all the
+patients/ hospitals in the city. The blood testing charges are controlled
+by government norms in India and no blood centre could charge beyond the
+approved cost norms.
+</p>
+
+<p>
+It could only recover the costs that it incurred during the blood
+banking process within these limits. CBC follows international quality
+standards in blood collection, processing and distribution.
+</p>
+
+<p>
+These activities involve high costs as most of the equipments and
+materials are imported for this purpose. It provides international
+quality blood products at 1/10 of international cost. Within this cost
+CBC manages to provide possible subsidies & benefits to poor and
+needy patients.
+</p>
+
+</div>
+
+</div>
+
+<!-- FOOTER SAME AS ABOUT -->
+<footer>
+
+<div class="footer-logo-container">
+<img src="logo.png" class="footer-logo">
+</div>
+
+<div class="footer-grid">
+
+<div>
+<h3>Anna Nagar</h3>
+<p><i class="fa fa-map-marker"></i> No.70 Sindhoor Complex</p>
+<p><i class="fa fa-phone"></i> 044-48504455</p>
+</div>
+
+<div>
+<h3>Ambattur</h3>
+<p><i class="fa fa-map-marker"></i> Plot No.2 Ambattur</p>
+<p><i class="fa fa-phone"></i> 044-42055222</p>
+</div>
+
+<div>
+<h3>Blood Enquiry</h3>
+<p><i class="fa fa-phone"></i> +91 8248572287</p>
+<p><i class="fa fa-phone"></i> +91 9962997094</p>
+</div>
+
+</div>
+
+<div class="footer-icons">
+<a href="#"><i class="fa fa-facebook"></i></a>
+<a href="#"><i class="fa fa-twitter"></i></a>
+<a href="#"><i class="fa fa-instagram"></i></a>
+<a href="#"><i class="fa fa-youtube"></i></a>
+</div>
+
+<p class="copyright">
+© Chennai Blood Centre
+</p>
+
+</footer>
+
+</body>
+</html>

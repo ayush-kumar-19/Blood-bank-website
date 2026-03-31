@@ -1,0 +1,203 @@
+body{
+margin:0;
+font-family:"Segoe UI",Arial;
+background:#f5f7fa;
+}
+
+.topbar{
+background:#eee;
+display:flex;
+align-items:center;
+padding:8px 20px;
+position:relative;
+overflow:hidden;
+}
+
+.icons a{
+margin-right:15px;
+color:#c40000;
+text-decoration:none;
+font-size:18px;
+}
+
+.availability{
+position:absolute;
+left:220px;
+white-space:nowrap;
+color:red;
+font-weight:bold;
+animation:moveText 12s linear infinite;
+}
+
+@keyframes moveText{
+from{left:220px;}
+to{left:100%;}
+}
+
+.main-header{
+display:flex;
+align-items:center;
+background:linear-gradient(to right,maroon,darkred);
+color:white;
+padding:25px 50px;
+height:110px;
+}
+
+.logo{
+width:50%;
+max-width:500px;
+}
+
+.header-text{
+flex:1;
+text-align:center;
+}
+
+.header-text h1{
+margin:0;
+font-size:32px;
+}
+
+/* NAVIGATION */
+nav{
+background:#b30000;
+padding:14px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:gold;
+}
+
+.slider{
+margin-top:30px;
+}
+
+.slider img{
+width:90%;
+height:420px;
+display:block;
+margin:auto;
+border-radius:12px;
+object-fit:cover;
+}
+
+.about{
+background:white;
+margin:30px auto;
+padding:40px 80px;
+border-radius:12px;
+width:70%;
+text-align:center;
+}
+
+.hover img{
+width:100%;
+}
+
+.blood-table{
+background:#fff;
+padding:40px;
+margin:30px auto;
+width:85%;
+border-radius:12px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th{
+background:maroon;
+color:white;
+padding:12px;
+}
+
+td{
+padding:10px;
+border-bottom:1px solid #ddd;
+text-align:center;
+}
+
+.camp{
+background:url("bg.png") center/cover;
+padding:70px;
+text-align:center;
+}
+
+form{
+background:rgba(139,0,0,0.85);
+padding:25px;
+border-radius:12px;
+color:white;
+display:inline-block;
+}
+
+input{
+display:block;
+margin:12px auto;
+padding:10px;
+width:260px;
+border:none;
+border-radius:6px;
+}
+
+button{
+background:white;
+color:maroon;
+border:none;
+padding:10px 18px;
+font-weight:bold;
+cursor:pointer;
+border-radius:6px;
+}
+
+footer{
+background:linear-gradient(to right,maroon,darkred);
+color:white;
+padding:30px;
+}
+
+.footer-logo-container{
+text-align:center;
+margin-bottom:25px;
+}
+
+.footer-logo{
+width:650px;
+max-width:90%;
+display:block;
+margin:auto;
+}
+
+.footer-grid{
+display:flex;
+justify-content:space-around;
+flex-wrap:wrap;
+}
+
+.footer-icons{
+text-align:center;
+margin-top:20px;
+}
+
+.footer-icons a{
+margin:12px;
+color:white;
+font-size:18px;
+text-decoration:none;
+}
+
+.copyright{
+text-align:center;
+margin-top:20px;
+}
+
